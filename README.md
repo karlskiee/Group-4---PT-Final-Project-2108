@@ -35,7 +35,7 @@ An interactive desktop GUI built with Python and Tkinter to visualize and compar
 3. Locate the ZIP file and *extract* it.
 4. **Launch** Visual Studio Code or any compiler that can *run* Tkinter.
 5. **Open** the extracted folder inside your editor/IDE.
-6. **Open** `Project_4_w-Guide.py` (or `project_four.py`).
+6. **Open** `Project_4_.py`.
 7. **Run** the Python file (Using VS Code click the **`Run` and `Start Debugging` or F5 button in your keyboard**).
 
 ## Group Members
