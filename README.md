@@ -45,9 +45,10 @@ An interactive desktop GUI built with Python and Tkinter to visualize and compar
      - Linux (Terminal):
     ```bash
     python3 Project_4_.py
+    
+---
 
-## Authors & Acknowledgements
-
+## Project Contributors
 <table>
   <tr>
     <th></th>
@@ -77,7 +78,7 @@ An interactive desktop GUI built with Python and Tkinter to visualize and compar
   </tr>
   <tr>
     <td>
-      <img src="" width="100" />
+      <img src="https://scontent.fmnl13-3.fna.fbcdn.net/v/t1.15752-9/942638133_1867703560924261_2689260245618058651_n.jpg?_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=9f807c&_nc_eui2=AeFYTKNHnrdJ1He3Xpf0ycPvXmpFnvQSgypeakWe9BKDKoqQx7nRZ9bXc1lLNreD8npLn8bgrYo5Xf7Sb-O0jomd&_nc_ohc=JJOlwyU72sMQ7kNvwHCshns&_nc_oc=AdqB26FtXXGBlqq_ZnIJw0T7HLCTWIKF7397mEiLvJ4YRMiLig3D_y9bkieGq83Z3nE&_nc_zt=23&_nc_ht=scontent.fmnl13-3.fna&_nc_ss=7c3a8&oh=03_Q7cD7AEXP8oGsYxVPHa8Xucbl-pJHyAdnFWtHerwlBQAyu0eTw&oe=6B3A20D9" width="100" />
     </td>
     <td>
       <b>Gaylan, Mark Louie</b><br>
