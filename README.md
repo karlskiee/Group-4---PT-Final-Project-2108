@@ -37,3 +37,56 @@ An interactive desktop GUI built with Python and Tkinter to visualize and compar
 5. **Open** the extracted folder inside your editor/IDE.
 6. **Open** `Project_4_w-Guide.py` (or `project_four.py`).
 7. **Run** the Python file (Using VS Code click the **`Run` and `Start Debugging` or F5 button in your keyboard**).
+
+## Group Members
+
+<table>
+  <tr>
+    <th></th>
+    <th>Name</th>
+  </tr>
+  <tr>
+    <td>
+      <img src="https://scontent.fmnl13-1.fna.fbcdn.net/v/t1.15752-9/942164327_29326525480331383_3314155814482166836_n.jpg?_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=9f807c&_nc_eui2=AeGUWwUkHfd2GISdWDdJm7ojNZ0P6aM9ROk1nQ_poz1E6SC8bjKPWhNCEocXnKMt442xOKu3150WeVTqh5qPUBwZ&_nc_ohc=c4pFEq3On_YQ7kNvwF10SzP&_nc_oc=Adp_f9HaosIfUqaSoMYWeyhkzMgzgCK1IJl8P3pCPxdoCqxf_xVlOrDAl-KgGSI_SUM&_nc_zt=23&_nc_ht=scontent.fmnl13-1.fna&_nc_ss=7c3a8&oh=03_Q7cD7AGUU12X8Tdb-hOpVYmWGC51AHaC4Dm4CvbL-mTBpROQxw&oe=6B3A18F6" width="100" />
+    </td>
+    <td>
+      <b>Aquino, Shan Leigh</b><br>
+      <a href="https://github.com/25-03495-jpg">
+        <img src="https://img.shields.io/badge/GitHub-100000?style=flat&logo=github&logoColor=white" alt="GitHub" />
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <img src="https://avatars.githubusercontent.com/u/330915795?v=4" width="100" />
+    </td>
+    <td>
+      <b>Dolor, John Karl</b><br>
+      <a href="https://github.com/karlskiee">
+        <img src="https://img.shields.io/badge/GitHub-100000?style=flat&logo=github&logoColor=white" alt="GitHub" />
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <img src="https://github.com/JM-HOBIE.png" width="100" />
+    </td>
+    <td>
+      <b>Gaylan, Mark Louie</b><br>
+      <a href="https://github.com/25-09777-prog">
+        <img src="https://img.shields.io/badge/GitHub-100000?style=flat&logo=github&logoColor=white" alt="GitHub" />
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <img src="https://scontent.fmnl13-5.fna.fbcdn.net/v/t1.15752-9/942179690_1820013372388066_6485857860475720474_n.jpg?_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=9f807c&_nc_eui2=AeHt6gA2GwDhN3B90I9Kqt3tJVH5ZnPKGs8lUflmc8oaz_DuJMOBKM50X63s5hOL93OI8pza2hW6PY7s0mAsHieO&_nc_ohc=PrU3Q5v-k3MQ7kNvwHAidFW&_nc_oc=AdpDOH-HxHhlrpIJBR-hAV8CNkD-35qA_P687z5Fvq4tV0Z5Rrs2D61L0drcRWMlR3E&_nc_zt=23&_nc_ht=scontent.fmnl13-5.fna&_nc_ss=7c3a8&oh=03_Q7cD7AFC-0RuAhNNo3cqo8v1QicYHc7m9VHT5eb59ljOQ1jlnA&oe=6B3A0B5F" width="100" />
+    </td>
+    <td>
+      <b>Onde, Gian Simon</b><br>
+      <a href="https://github.com/Stack2Stack-Band4Band">
+        <img src="https://img.shields.io/badge/GitHub-100000?style=flat&logo=github&logoColor=white" alt="GitHub" />
+      </a>
+    </td>
+  </tr>
+</table>
