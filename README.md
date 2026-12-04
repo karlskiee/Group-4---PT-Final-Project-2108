@@ -69,7 +69,7 @@ An interactive desktop GUI built with Python and Tkinter to visualize and compar
   </tr>
   <tr>
     <td>
-      <img src="https://github.com/JM-HOBIE.png" width="100" />
+      <img src="" width="100" />
     </td>
     <td>
       <b>Gaylan, Mark Louie</b><br>
