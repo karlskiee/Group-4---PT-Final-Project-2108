@@ -16,8 +16,6 @@ An interactive desktop GUI built with Python and Tkinter to visualize and compar
 
 ## Requirements
 
-- **Visual Studio Code**
-   - *Or Any Compiler that can run Tkinter*
 - **Python 3.7+**
 - **Tkinter** (bundled with standard Python on Windows & macOS)
 
@@ -28,17 +26,27 @@ An interactive desktop GUI built with Python and Tkinter to visualize and compar
 
 ---
 
-# How to Run it
+## How to Run It
 
-<img width="785" height="402" alt="image" src="https://github.com/user-attachments/assets/fc64bee6-25ea-4a26-84ec-0d2b58b3c154" />
+1. Download and extract the project folder from GitHub (or clone the repository).
+2. Open your terminal / command prompt and navigate to the extracted project folder:
+   ```bash
+   cd path/to/Group-4---PT-Final-Project-2108
+3. Run the program according to your operating system:
+   
+    - Windows (Command Prompt / CMD):
+    ```bash
+    python Project_4_.py
+    ```
+    - macOS (Terminal):
+     ```bash
+    python3 Project_4_.py
+    ```
+     - Linux (Terminal):
+    ```bash
+    python3 Project_4_.py
 
-3. Locate the ZIP file and *extract* it.
-4. **Launch** Visual Studio Code or any compiler that can *run* Tkinter.
-5. **Open** the extracted folder inside your editor/IDE.
-6. **Open** `Project_4_.py`.
-7. **Run** the Python file (Using VS Code click the **`Run` and `Start Debugging` or F5 button in your keyboard**).
-
-## Group Members
+## Authors & Acknowledgements
 
 <table>
   <tr>
